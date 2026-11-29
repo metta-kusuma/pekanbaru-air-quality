@@ -1606,3 +1606,4 @@ Timestamp,City,Weather_Main,Weather_Desc,Temp_C,Feels_Like_C,Humidity_Pct,Pressu
 2026-11-30 00:05:44,Pekanbaru,Thunderstorm,thunderstorm with heavy rain,24.15,25.23,100,1013,1.54,40,2000
 2026-11-30 01:05:43,Pekanbaru,Thunderstorm,thunderstorm with heavy rain,24.15,25.23,100,1013,3.6,40,1500
 2026-11-30 02:05:43,Pekanbaru,Thunderstorm,thunderstorm with rain,24.15,25.23,100,1012,2.57,40,2000
+2026-11-30 03:05:46,Pekanbaru,Rain,moderate rain,24.15,25.23,100,1012,1.54,75,6000
