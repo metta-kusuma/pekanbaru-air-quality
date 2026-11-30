@@ -1633,3 +1633,4 @@ Timestamp,City,Latitude,Longitude,OW_US_AQI_Calc,OW_AQI_Status,OW_AQI_Index,PM25
 2026-12-01 03:05:52,Pekanbaru,0.5071,101.4478,110,Tidak Sehat bagi Kelompok Sensitif,3,39.33,41.92,1134.6,34.84,2.54,5.93,12.45,0.57,7,Baik,"Kototabang, Indonesia",pm25
 2026-12-01 04:05:54,Pekanbaru,0.5071,101.4478,105,Tidak Sehat bagi Kelompok Sensitif,3,37.29,39.55,1151.31,34.96,1.48,5.45,12.61,0.88,8,Baik,"Kototabang, Indonesia",pm25
 2026-12-01 05:05:48,Pekanbaru,0.5071,101.4478,101,Tidak Sehat bagi Kelompok Sensitif,3,35.64,37.69,1151.51,33.8,0.79,4.9,12.57,1.3,5,Baik,"Kototabang, Indonesia",pm25
+2026-12-01 06:05:54,Pekanbaru,0.5071,101.4478,98,Sedang,3,34.47,36.59,1176.48,34.33,0.48,4.77,13.32,1.84,3,Baik,"Kototabang, Indonesia",pm25
