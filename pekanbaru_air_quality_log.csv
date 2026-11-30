@@ -1618,3 +1618,4 @@ Timestamp,City,Latitude,Longitude,OW_US_AQI_Calc,OW_AQI_Status,OW_AQI_Index,PM25
 2026-11-30 12:05:41,Pekanbaru,0.5071,101.4478,24,Baik,1,5.78,6.6,231.39,2.83,28.93,1.76,0.41,0.58,14,Baik,"Kototabang, Indonesia",pm25
 2026-11-30 13:05:50,Pekanbaru,0.5071,101.4478,28,Baik,1,6.65,7.45,220.98,2.36,34.35,1.73,0.47,0.38,6,Baik,"Kototabang, Indonesia",pm25
 2026-11-30 14:05:41,Pekanbaru,0.5071,101.4478,38,Baik,1,9.02,10.44,272.94,4.01,37.37,2.17,1.48,0.5,6,Baik,"Kototabang, Indonesia",pm25
+2026-11-30 15:05:54,Pekanbaru,0.5071,101.4478,52,Sedang,2,12.42,14.87,378.03,7.99,40.83,3.3,3.4,0.64,6,Baik,"Kototabang, Indonesia",pm25
