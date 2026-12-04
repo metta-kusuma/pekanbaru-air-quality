@@ -1721,3 +1721,4 @@ Timestamp,City,Weather_Main,Weather_Desc,Temp_C,Feels_Like_C,Humidity_Pct,Pressu
 2026-12-04 19:05:43,Pekanbaru,Mist,mist,25.15,26.33,100,1008,1.54,40,4000
 2026-12-04 20:05:44,Pekanbaru,Mist,mist,25.15,26.33,100,1009,0,20,4000
 2026-12-04 21:05:48,Pekanbaru,Mist,mist,25.15,26.33,100,1009,1.54,40,4500
+2026-12-04 22:05:45,Pekanbaru,Mist,mist,25.15,26.33,100,1009,1.54,20,4500
