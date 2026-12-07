@@ -1778,3 +1778,4 @@ Timestamp,City,Weather_Main,Weather_Desc,Temp_C,Feels_Like_C,Humidity_Pct,Pressu
 2026-12-07 04:05:40,Pekanbaru,Rain,moderate rain,26.15,26.15,94,1008,1.03,40,8000
 2026-12-07 05:05:44,Pekanbaru,Rain,moderate rain,26.15,26.15,94,1008,0,75,8000
 2026-12-07 06:05:50,Pekanbaru,Rain,light rain,26.15,26.15,94,1009,1.54,40,7000
+2026-12-07 07:05:48,Pekanbaru,Thunderstorm,thunderstorm,25.15,26.18,94,1010,3.6,40,6000
