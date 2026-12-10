@@ -1855,3 +1855,4 @@ Timestamp,City,Weather_Main,Weather_Desc,Temp_C,Feels_Like_C,Humidity_Pct,Pressu
 2026-12-10 09:05:46,Pekanbaru,Mist,mist,26.15,26.15,94,1011,0,20,5000
 2026-12-10 10:05:48,Pekanbaru,Clouds,scattered clouds,28.15,32.16,78,1010,1.54,40,8000
 2026-12-10 11:05:52,Pekanbaru,Clouds,broken clouds,29.15,34.94,79,1010,1.54,75,8000
+2026-12-10 12:05:45,Pekanbaru,Rain,light rain,31.15,38,70,1009,2.06,75,9000
