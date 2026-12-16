@@ -2002,3 +2002,4 @@ Timestamp,City,Latitude,Longitude,OW_US_AQI_Calc,OW_AQI_Status,OW_AQI_Index,PM25
 2026-12-16 12:05:54,Pekanbaru,0.5071,101.4478,42,Baik,2,10.07,11.41,318.6,3.49,38.81,1.76,0.61,0.38,25,Baik,"Bandaraya Melaka, Melaka, Malaysia",
 2026-12-16 13:05:52,Pekanbaru,0.5071,101.4478,43,Baik,2,10.32,11.79,330.46,4.11,34.76,1.73,0.77,0.25,25,Baik,"Bandaraya Melaka, Melaka, Malaysia",
 2026-12-16 14:05:49,Pekanbaru,0.5071,101.4478,47,Baik,2,11.22,13.11,382.12,6.34,31.06,2.23,1.58,0.25,24,Baik,"Bandaraya Melaka, Melaka, Malaysia",
+2026-12-16 15:05:45,Pekanbaru,0.5071,101.4478,54,Sedang,2,13.49,16.13,476.75,10.1,30,3.21,3.06,0.47,24,Baik,"Bandaraya Melaka, Melaka, Malaysia",
