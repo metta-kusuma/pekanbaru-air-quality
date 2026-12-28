@@ -2287,3 +2287,4 @@ Timestamp,City,Weather_Main,Weather_Desc,Temp_C,Feels_Like_C,Humidity_Pct,Pressu
 2026-12-28 10:06:00,Pekanbaru,Clouds,broken clouds,26.15,26.15,89,1016,1.03,75,8000
 2026-12-28 11:06:03,Pekanbaru,Clouds,broken clouds,28.15,32.16,78,1015,2.06,75,9000
 2026-12-28 12:05:48,Pekanbaru,Clouds,broken clouds,29.15,33.86,74,1014,2.06,75,8000
+2026-12-28 13:05:54,Pekanbaru,Rain,light rain,28.15,32.16,78,1013,3.09,75,6000
