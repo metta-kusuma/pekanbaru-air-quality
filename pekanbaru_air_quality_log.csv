@@ -2350,3 +2350,4 @@ Timestamp,City,Latitude,Longitude,OW_US_AQI_Calc,OW_AQI_Status,OW_AQI_Index,PM25
 2026-12-31 00:06:09,Pekanbaru,0.5071,101.4478,115,Tidak Sehat bagi Kelompok Sensitif,3,41.26,45.22,951.13,21.41,21.85,4.99,8.36,0.01,31,Baik,"Bandaraya Melaka, Melaka, Malaysia",
 2026-12-31 01:05:57,Pekanbaru,0.5071,101.4478,120,Tidak Sehat bagi Kelompok Sensitif,3,43.36,46.52,951.18,20.41,18.1,4.59,8.19,0.02,31,Baik,"Bandaraya Melaka, Melaka, Malaysia",
 2026-12-31 02:05:56,Pekanbaru,0.5071,101.4478,121,Tidak Sehat bagi Kelompok Sensitif,3,43.73,46.35,934.77,15.19,11.03,2.76,4.39,0.07,30,Baik,"Bandaraya Melaka, Melaka, Malaysia",
+2026-12-31 03:06:01,Pekanbaru,0.5071,101.4478,123,Tidak Sehat bagi Kelompok Sensitif,3,44.46,46.91,928.6,12.74,6.84,2.15,3.77,0.17,29,Baik,"Bandaraya Melaka, Melaka, Malaysia",
