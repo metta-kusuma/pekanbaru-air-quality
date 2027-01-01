@@ -2381,3 +2381,4 @@ Timestamp,City,Weather_Main,Weather_Desc,Temp_C,Feels_Like_C,Humidity_Pct,Pressu
 2027-01-01 09:05:50,Pekanbaru,Rain,moderate rain,27.15,30.39,83,1013,2.57,20,9000
 2027-01-01 10:06:04,Pekanbaru,Rain,light rain,28.15,32.98,83,1013,3.09,40,10000
 2027-01-01 11:05:48,Pekanbaru,Clouds,broken clouds,29.15,34.94,79,1012,2.06,75,10000
+2027-01-01 12:05:49,Pekanbaru,Clouds,scattered clouds,30.15,36.44,74,1011,1.54,40,10000
